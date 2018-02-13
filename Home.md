@@ -11,9 +11,9 @@ This project attempts to create an Android app to control Iot stuff using augmen
 
 ## Members and Roles
 
-* Alfonso Landin Piñeiro
-* Javier Osa Pérez
-* Alejandro Peral Taboada
-* César Miguel Santiago Nuñez
-* Raúl Santoveña Gómez
-* Brais Rey Souto
+* Alfonso Landin Piñeiro - Device Comunication
+* Javier Osa Pérez - Social Media & API
+* Alejandro Peral Taboada - CEO
+* César Miguel Santiago Nuñez - Sensors & Hardware
+* Raúl Santoveña Gómez - Aumented Reality UX
+* Brais Rey Souto - Standar UX
