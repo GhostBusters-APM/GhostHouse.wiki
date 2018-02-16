@@ -17,3 +17,5 @@ This project attempts to create an Android app to control Iot stuff using augmen
 * César Miguel Santiago Nuñez - Sensors & Hardware
 * Raúl Santoveña Gómez - Augmented Reality UX
 * Brais Rey Souto - Standar UX
+
+## [State of art](https://github.com/GhostBusters-APM/GhostHouse/wiki/State-of-Art)
