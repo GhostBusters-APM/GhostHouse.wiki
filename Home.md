@@ -8,6 +8,8 @@ This project attempts to create an Android app to control Iot stuff using augmen
 2. Control the device with augmented reality
 3. Record de device data on the internet and see it on the phone
 
+## High Level Architecture
+![Architecture](ArchitectureHighLevelDesing.png)
 
 ## Members and Roles
 
