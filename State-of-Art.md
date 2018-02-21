@@ -6,3 +6,5 @@ State of Art in Iot
 * [Loxone Smart Home](https://github.com/GhostBusters-APM/GhostHouse/wiki/Loxone-Smart-Home)
 * [HSC](https://github.com/GhostBusters-APM/GhostHouse/wiki/HSC)
 * [Wink](https://github.com/GhostBusters-APM/GhostHouse/wiki/Wink)
+* [MQTT Dash](https://github.com/GhostBusters-APM/GhostHouse/wiki/Mqtt-Dash)
+* [IoT Manager](https://github.com/GhostBusters-APM/GhostHouse/wiki/IoT-Manager)
