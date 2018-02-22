@@ -5,7 +5,9 @@ Aplicación para casas inteligentes.
 Características:
 * Control de dispositivos(luces, persianas, climatización…), audiovisuales (televisión, dispositivos de audio, dvd…), videoporteros y cámaras IP (Axis y Mobotix) en tiempo real.
 * Permite crear ambientes personalizados. Por ejemplo, se puede crear el ambiente “relax” que ajustará la luz principal al 30% y configurará la temperatura de consigna a 25ºC.
-* Interfaz fácil e intuitiva.
+* Automatización de los diferentes dispositivos. Ejemplo: temperatura en cierta habitación a cierta hora, encendido automático del televisor...
+* Interfaz simple e intuitiva.
+* Posibilidad de verificar la temperatura, humedad, presión, calidad del aire, potencia, voltaje, corriente, velocidad, velocidad del viento, nivel de luminosidad y lluvia. Además, se puede por ejemplo, combinar algunos de estos lectores para generar alertas.
 
 ![](https://lh4.ggpht.com/DbXd14nsT3-8CstY2jSed4u5Xb5OjpCAEDPf2btWtBU3yyBX-0i_WFJBsGVMZaNYUZ0=h900-rw)
 
