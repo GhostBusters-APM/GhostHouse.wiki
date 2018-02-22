@@ -3,6 +3,8 @@ Aplicación para casas inteligentes.
 [Play Store](https://play.google.com/store/apps/details?id=com.imperihome.lite&hl=es)
 
 Características:
+* Posibilidad de crear tu propio Dashboard.
+* 
 
 ![](https://lh5.ggpht.com/4inZUJSz9pczM65xQx0kdhL_7v8lhVLJsE57sqlQqStjWEsyvBHHJFk8Ww7j-hxd3w=h900-rw)
 
