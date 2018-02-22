@@ -3,8 +3,14 @@ Aplicación para casas inteligentes.
 [Play Store](https://play.google.com/store/apps/details?id=com.imperihome.lite&hl=es)
 
 Características:
-* Posibilidad de crear tu propio Dashboard.
-* 
+* Control de dispositivos como luces, cámaras, detectores de humo, termostatos, persianas... Todo ello individualizado para cada espacio añadido (Ejemplo: habitación principal, salón, baño...).
+* Acceso a los servicios o datos de Smart City: movilidad urbana, contadores de consumo de energía, calidad del aire...
+* Posibilidad de securizar diferentes sensores, permitiendo o no la modificación de sus parámetros al resto de usuarios. Además, permite alertar en todo momento cada vez que se realiza alguna modificación en algún dispositivo.
+* Muestra de estadísticas de diferentes parámetros en gráficos.
+* Reconocimiento de voz.
+* Detección automática de red local o remota.
+* Posibilidad de diseñar tu propio Dashboard.
+
 
 ![](https://lh5.ggpht.com/4inZUJSz9pczM65xQx0kdhL_7v8lhVLJsE57sqlQqStjWEsyvBHHJFk8Ww7j-hxd3w=h900-rw)
 
