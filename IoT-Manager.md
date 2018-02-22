@@ -3,8 +3,10 @@ Aplicación para el control de dispositivos _inteligentes_.
 [Play store](https://play.google.com/store/apps/details?id=ru.esp8266.iotmanager&hl=es_419)
 
 Características:
-* Característica 1
-* Característica 2
+* Permite gestionar dispositivos diferentes dispositivos que soporten el protocolo MQTT, como Arduino o ESP8266.
+* Asistente de conexión para un inicio rápido.
+* Registro de eventos detallados para facilitar la depuración de dispositivos IoT.
+* Estadísticas de uso para optimizar el intercambio de datos.
 
 [Ejemplo de uso](https://www.youtube.com/watch?v=-cbrn1lQGhM&feature=youtu.be)
 
