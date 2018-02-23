@@ -23,3 +23,31 @@ This project attempts to create an Android app to control Iot stuff using augmen
 ## High Level Architecture
 
 ## [State of art](https://github.com/GhostBusters-APM/GhostHouse/wiki/State-of-Art)
+
+***
+
+## Functionalities
+### Android
+List of screens 
+#### Login Screen
+* Google Auth
+#### Home Page
+* Device List
+* Show if direct conection
+* Add new Device
+#### Device Details Screen
+* Show device details
+* Edit / Remove
+* Device Control buttons
+#### User Screen
+* Logout
+* Profile 
+#### Historic Screen
+* Energy consumption chart
+#### AR Screen
+* Detect device
+* Control Device
+
+
+### Cloud
+### IoT
