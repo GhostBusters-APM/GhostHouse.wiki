@@ -9,7 +9,7 @@ This project attempts to create an Android app to control Iot stuff using augmen
 3. Record de device data on the internet and see it on the phone
 
 ## High Level Architecture
-![Architecture](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/ArchitectureHighLevelDesing.png)
+![Architecture](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/img/ArchitectureHighLevelDesing.png)
 
 ## Members and Roles
 
