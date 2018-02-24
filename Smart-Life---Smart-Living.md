@@ -10,7 +10,7 @@ Características:
 * Compartir fácilmente dispositivos entre miembros de la familia.
 * Recibir alertas en tiempo real para garantizar la seguridad.
 
-![](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/img/stateofart/Smart-Life-001.png)
-![](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/img/stateofart/Smart-Life-002.png)
-![](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/img/stateofart/Smart-Life-003.png)
-![](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/img/stateofart/Smart-Life-004.png)
+![](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/Smart-Life-001.png)
+![](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/Smart-Life-002.png)
+![](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/Smart-Life-003.png)
+![](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/Smart-Life-004.png)
