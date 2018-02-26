@@ -29,7 +29,7 @@ This project attempts to create an Android app to control Iot stuff using augmen
 ## Functionalities
 ### Android
 [Mockup](https://marvelapp.com/60ag5f1)
-#### Login Screen
+#### [Login Screen](https://github.com/GhostBusters-APM/GhostHouse/wiki/Login-Screen)
 * Google Auth
 #### [Home Screen](https://github.com/GhostBusters-APM/GhostHouse/wiki/Home-Screen) 
 * Device List
@@ -41,7 +41,7 @@ This project attempts to create an Android app to control Iot stuff using augmen
 * Device Control buttons
 #### New Device Screen
 * Insert device params
-#### User Screen
+#### [User Screen](https://github.com/GhostBusters-APM/GhostHouse/wiki/User-Scren)
 * Logout
 * Profile 
 #### Historic Screen
