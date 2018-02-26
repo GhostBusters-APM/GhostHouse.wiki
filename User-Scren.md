@@ -4,7 +4,7 @@ It's the user screen, it allows the user to manage his account and personal sett
 
 * Mockup
 
-![User Screen](http://i68.tinypic.com/5l87px.jpg)
+![User Screen](http://i65.tinypic.com/2d7sfit.jpg)
 
 * Android Studio View
 * Android ADB View
