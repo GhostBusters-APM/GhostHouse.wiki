@@ -35,7 +35,7 @@ This project attempts to create an Android app to control Iot stuff using augmen
 * Device List
 * Show if direct conection
 * Add new Device
-#### Device Details Screen
+#### [Device Details Screen](https://github.com/GhostBusters-APM/GhostHouse/wiki/Device-Details-Screen)
 * Show device details
 * Edit / Remove
 * Device Control buttons
@@ -44,7 +44,7 @@ This project attempts to create an Android app to control Iot stuff using augmen
 #### [User Screen](https://github.com/GhostBusters-APM/GhostHouse/wiki/User-Scren)
 * Logout
 * Profile 
-#### Historic Screen
+#### [Historic Screen](https://github.com/GhostBusters-APM/GhostHouse/wiki/Historic-Screen)
 * Energy consumption chart
 #### AR Screen
 * Detect device
