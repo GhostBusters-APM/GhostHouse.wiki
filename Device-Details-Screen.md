@@ -11,5 +11,6 @@ Android Studio View
 
 ![DeviceDetailsMockup](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/DeviceDetailsScreenAndroidStudio.png)
 
+Android ADB View
 
 ![DeviceDetailsMockup](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/DeviceDetailsScreen.png)
