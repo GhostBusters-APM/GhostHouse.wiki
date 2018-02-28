@@ -8,5 +8,6 @@ It's the login screen, it allows the user to login into de app.
 
 * Android Studio View
 
+![login screen](http://i65.tinypic.com/oa7vir.png)
 
 * Android ADB View
