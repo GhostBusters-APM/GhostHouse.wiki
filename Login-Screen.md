@@ -12,4 +12,4 @@ It's the login screen, it allows the user to login into de app.
 
 * Android ADB View
 
-![login screen](http://i63.tinypic.com/2iwacm.png)
+![login screen](http://i67.tinypic.com/x3u7ix.png)
