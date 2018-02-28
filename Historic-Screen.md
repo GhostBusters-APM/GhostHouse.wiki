@@ -8,8 +8,8 @@ Mockup
 
 Android Studio
 
-![AndroidStudio](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/android_studio_historic.PNG)
+![AndroidStudio](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/android_studio_historic.png)
 
 ADB
 
-![ADB](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/adb_historic.PNG)
+![ADB](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/adb_historic.png)
