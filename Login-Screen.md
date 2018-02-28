@@ -11,3 +11,5 @@ It's the login screen, it allows the user to login into de app.
 ![login screen](http://i65.tinypic.com/oa7vir.png)
 
 * Android ADB View
+
+![login screen](http://i63.tinypic.com/2iwacm.png)
