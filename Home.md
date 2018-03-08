@@ -27,7 +27,9 @@ This project attempts to create an Android app to control Iot stuff using augmen
 ***
 
 ## Functionalities
-### Android
+
+
+### Sceens
 [Mockup](https://marvelapp.com/60ag5f1)
 #### [Login Screen](https://github.com/GhostBusters-APM/GhostHouse/wiki/Login-Screen)
 * Google Auth
@@ -50,6 +52,14 @@ This project attempts to create an Android app to control Iot stuff using augmen
 * Detect device
 * Control Device
 
+### Screens and services
+![Interactions](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/AndroidIteraciones.png)
+
+The three main services are:
+
+* Service Discovery - allows the app to detect the different iot devices inside a network
+* Service Controller - allows the app to interact with a device in the same network or through the Internet
+* Service Cloud - allows the app to get data from the cloud server
 
 ### Cloud
 ### IoT
