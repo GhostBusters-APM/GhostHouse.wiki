@@ -1,8 +1,8 @@
 User Screen
 
-Esta pantalla permite al usuario gestionar su cuenta y la configuración personal.
+Esta pantalla permite al usuario gestionar su cuenta y su configuración personal.
 
-En la parte superior de la pantalla muestra la imagen de perfil del usuario. A través de esta pantalla, se podrán cambiar las diferentes opciones disponibles por medio de _Dropdowns_, _CheckBoxes_, _Toggle Buttons_, etc... En la parte inferior de la misma, el usuario dispone de un botón para cerrar su sesión.
+A través de la misma, se podrán cambiar las diferentes opciones disponibles, como por ejemplo activar y desactivar las notificaciones de la aplicación. Todo por medio de diferentes elementos como _Dropdowns_, _CheckBoxes_, _Toggle Buttons_, etc... Además, en la parte superior de la pantalla se muestra la imagen de perfil del usuario y en la parte inferior el usuario dispone de un botón para cerrar su sesión. Si el usuario no ha accedido con su cuenta a la aplicación, se mostrará un botón verde de "Log in" para su acceso.
 
 * Mockup
 
