@@ -1,6 +1,8 @@
 User Screen
 
-It's the user screen, it allows the user to manage his account and personal settings.
+Esta pantalla permite al usuario gestionar su cuenta y la configuración personal.
+
+En la parte superior de la pantalla muestra la imagen de perfil del usuario. A través de esta pantalla, se podrán cambiar las diferentes opciones disponibles por medio de Dropdowns, CheckBoxes, Toggle Buttons, etc... En la parte inferior de la misma, el usuario dispone de un botón para cerrar su sesión.
 
 * Mockup
 
