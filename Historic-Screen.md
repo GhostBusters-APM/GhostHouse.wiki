@@ -1,6 +1,8 @@
 Historic Screen
 
-This screen shows a graphic of the consumption of all devices.
+This screen shows a graph of the consumption of all devices.
+
+In this screen the user can consult the consumption of the last months in a graph, and other data such as the total consumption of the last six months or the mean consumption of the last year.
 
 Mockup
 
