@@ -1,5 +1,9 @@
 
 It's the login screen, it allows the user to login into de app. It's an activity that has integrated the Google Sign-In system to simplify the login in the application.
+
+**aSync Tast**
+This requires an async task to log in to the application.
+
 * Mockup
 
 ![login screen](http://i66.tinypic.com/1z5hxn8.jpg)
