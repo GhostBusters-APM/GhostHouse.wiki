@@ -63,5 +63,16 @@ The three main services are:
 * Service Controller - allows the app to interact with a device in the same network or through the Internet
 * Service Cloud - allows the app to get data from the cloud server
 
+### Data Storage 
+The application needs to store the devices of the different users in the cloud and for better experience purpouses in the phone as well. 
+
+* Data is stored in the cloud using a RDB and the main entities are the devices and their power draw across time.
+* In the phone there is a copy of the user's data and due to the requirements of the AR library its also necesary to use the external data storage
+
+### Media
+The application doesn't need any other media resources rather than the back camera
+
+* The AR library needs access to the camera but it does not save any capture
+
 ### Cloud
 ### IoT
