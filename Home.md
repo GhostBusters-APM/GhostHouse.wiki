@@ -48,7 +48,7 @@ This project attempts to create an Android app to control Iot stuff using augmen
 * Profile 
 #### [Historic Screen](https://github.com/GhostBusters-APM/GhostHouse/wiki/Historic-Screen)
 * Energy consumption chart
-#### AR Screen
+#### [AR Screen](https://github.com/GhostBusters-APM/GhostHouse/wiki/AR-Screen)
 * Detect device
 * Control Device
 #### [Devices Tablet Screen](https://github.com/GhostBusters-APM/GhostHouse/wiki/Devices-Tablet-Screen)
