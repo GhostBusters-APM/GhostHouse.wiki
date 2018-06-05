@@ -1,6 +1,6 @@
 * [Home](https://github.com/GhostBusters-APM/GhostHouse/wiki)
 * [State of art](https://github.com/GhostBusters-APM/GhostHouse/wiki/State-of-Art)
-* Sceenes
+* [Scenes](https://github.com/GhostBusters-APM/GhostHouse/wiki#sceens)
   * [Mockups](https://marvelapp.com/60ag5f1/screen/38904527)
   * [Login](https://github.com/GhostBusters-APM/GhostHouse/wiki/Login-Screen)
   * [Home](https://github.com/GhostBusters-APM/GhostHouse/wiki/Home-Screen)
