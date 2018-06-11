@@ -1,5 +1,7 @@
 
-It's the login screen, it allows the user to login into de app. It's an activity that has integrated the Google Sign-In system to simplify the login in the application.
+It's the login screen, it allows the user to login into de app. It's an activity that has integrated the Google Sign-In system to simplify the login in the application. 
+
+To integrate Google Sign-In in our app, we must configure the settings in Google API Console. We need to provide the app's package name and the SHA-1 hash of our signing certificate. Its create a  OAuth 2.0 client ID. 
 
 **aSync Task**
 
