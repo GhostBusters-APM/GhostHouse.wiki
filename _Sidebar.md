@@ -11,3 +11,4 @@
   * [Ar](https://github.com/GhostBusters-APM/GhostHouse/wiki/AR-Screen)
   * [Table view](https://github.com/GhostBusters-APM/GhostHouse/wiki/Devices-Tablet-Screen)
 * [Database](https://github.com/GhostBusters-APM/GhostHouse/wiki/Database)
+* [Synchronization service](https://github.com/GhostBusters-APM/GhostHouse/wiki/Synchronization-service-(RemoteSyncService))
