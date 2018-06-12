@@ -98,7 +98,7 @@ This project use a Sonoff POW to control the diferent devices an get a consumpti
 
 In this case we use the Arduino IDE to code and compile, and a FTDI to load it in the Sonoff POW, conecting it as in the images:
 
-![FTDI](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/ftdi.jpg)
+![FTDI](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/ftdi.png)
 
-![Sonoff](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/sonoff.jpg)
+![Sonoff](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/sonoff.png)
 
