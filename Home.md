@@ -75,3 +75,30 @@ The application doesn't need any other media resources rather than the back came
 
 ### Cloud
 ### IoT
+
+This project use a Sonoff POW to control the diferent devices an get a consumption measurement. 
+
+#### Libraries used
+
+* TimeLib
+* ESP8266
+* ESP8266WiFi
+* WiFiUdp
+* NTPClient
+* ArduinoJson
+* PubSubClient
+* Time
+* Timezone
+* MQTT
+* uMQTTBroker
+* ESP8266HTTPClient
+* HLW8012
+
+#### Preparation to compile and load the code
+
+In this case we use the Arduino IDE to code and compile, and a FTDI to load it in the Sonoff POW, conecting it as in the images:
+
+![FTDI](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/ftdi.jpg)
+
+![Sonoff](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/sonoff.jpg)
+
