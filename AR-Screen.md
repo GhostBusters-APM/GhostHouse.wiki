@@ -13,6 +13,8 @@ A través de Autodesk Maya 2018 se crea el modelo 3D y se configuran las diferen
 # Vuforia
 # Unity
 ## Detección de la pulsación
+Para detectar cuando el usuario pulsa en el botón para encender o apagar el dispositivo, se utiliza un rayo (Raycast) que comprueba si se ha colisionado con el modelo. El rayo guarda los objetos con los que ha colisionado, por lo que se comprueba si el objeto con el que ha colisionado es el Switch.
+
         if ((Input.touchCount > 0) && (Input.GetTouch(0).phase == TouchPhase.Began))
         {
             Ray raycast = Camera.main.ScreenPointToRay(Input.GetTouch(0).position);
@@ -27,7 +29,9 @@ A través de Autodesk Maya 2018 se crea el modelo 3D y se configuran las diferen
                                
             }
         }
-## Petición MQTT      
+## Petición MQTT 
+Si el usuario ha pulsado el botón, en función de su estado (apagado o encendido), se llama a una función correspondiente en Android que a través del estado que recibe como parámetro realiza la llamada MQTT bien para encender el dispositivo, o bien para apagarlo.
+     
                     AndroidJavaObject arPlugin = new AndroidJavaObject ("com.github.ghostbusters.ghosthouse.helper.unity.ArPlugin");
                     AndroidJavaClass unityPlayer = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
                     AndroidJavaObject activity = unityPlayer.GetStatic<AndroidJavaObject>("currentActivity");
