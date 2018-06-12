@@ -10,3 +10,4 @@
   * [Data](https://github.com/GhostBusters-APM/GhostHouse/wiki/Historic-Screen)
   * [Ar](https://github.com/GhostBusters-APM/GhostHouse/wiki/AR-Screen)
   * [Table view](https://github.com/GhostBusters-APM/GhostHouse/wiki/Devices-Tablet-Screen)
+* [Database](https://github.com/GhostBusters-APM/GhostHouse/wiki/Database)
