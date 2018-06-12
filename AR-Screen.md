@@ -7,7 +7,9 @@ Para la implementación se ha hecho uso de 4 plataformas.
 * Android/Android Studio: Tras su creación en Unity, la aplicación se embebe a su vez en la aplicación de Android.
 # Maya
 A través de Autodesk Maya 2018 se crea el modelo 3D y se configuran las diferentes animaciones que se llevarán a cabo cuando el usuario pulse el botón. 
-[Imagen Modelo 3D]
+
+![Modelo 3D](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/Modelo_3D.PNG)
+
 # Vuforia
 # Unity
 ## Detección de la pulsación
