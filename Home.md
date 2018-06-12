@@ -28,7 +28,7 @@ This project attempts to create an Android app to control Iot stuff using augmen
 ## Functionalities
 
 
-### Sceens
+### Screens
 [Mockup](https://marvelapp.com/60ag5f1)
 #### [Login Screen](https://github.com/GhostBusters-APM/GhostHouse/wiki/Login-Screen)
 * Google Auth
