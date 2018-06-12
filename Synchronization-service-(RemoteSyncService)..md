@@ -1,0 +1,3 @@
+Service to communicate with the backend and synchronize data with it. It fetches the user devices and the power data associated with it. The service is set up to automatically fetch the user devices every 15 minutes, but a synchronization can be scheduled by any part of the application at any time. This postpones the next scheduled update until another 15 minutes have passed.
+
+Device power data is updated in a more tightly schedule, to allow to refresh the data when it is being shown more frequently. This implies a bigger data usage, so the updating is only triggered when power data view is shown, and stopped once is no longer active.
