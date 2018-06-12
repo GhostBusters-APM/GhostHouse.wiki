@@ -37,7 +37,7 @@ Si el usuario ha pulsado el botón, en función de su estado (apagado o encendid
                     AndroidJavaObject activity = unityPlayer.GetStatic<AndroidJavaObject>("currentActivity");
                     AndroidJavaObject context = activity.Call<AndroidJavaObject>("getApplicationContext");
                     arPlugin.Call ("call", new AndroidPluginCallback (),context,off);
-Blabla
+ 
 
     class AndroidPluginCallback : AndroidJavaProxy
     {
@@ -54,6 +54,7 @@ Blabla
     }
 
 ## Animación
+Además de comunicarse con la aplicación Android, cuando se pulsa el botón también se activa la animación del modelo, como se puede ver en el fragmento de código que se muestra a continuación. Para esto se tiene en cuenta el estado del dispositivo, es decir, si este se encuentra encendido o apagado, y además se enciende una luz verde o roja en función en uno u otro estado.
                 if (raycastHit.collider.name == "Switch")
                 {
                     if (off) 
