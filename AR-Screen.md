@@ -55,6 +55,7 @@ Si el usuario ha pulsado el botón, en función de su estado (apagado o encendid
 
 ## Animación
 Además de comunicarse con la aplicación Android, cuando se pulsa el botón también se activa la animación del modelo, como se puede ver en el fragmento de código que se muestra a continuación. Para esto se tiene en cuenta el estado del dispositivo, es decir, si este se encuentra encendido o apagado, y además se enciende una luz verde o roja en función en uno u otro estado.
+
                 if (raycastHit.collider.name == "Switch")
                 {
                     if (off) 
@@ -69,6 +70,11 @@ Además de comunicarse con la aplicación Android, cuando se pulsa el botón tam
                         off = true;
                     }
                 }
+
+También es necesario un controlador de la animación en Android, que establece las transiciones entre las animaciones activándolas cuando de manera programática se activa el Trigger oportuno, como puede verse en el fragmento anterior. En la siguiente imagen se muestra el esquema de animación utilizado.
+
+![Animacion Unity](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/Animacion_Unity.PNG)
+
 # Android
 # Tutorial para regenerar pantalla de unity en la aplicacion
 
