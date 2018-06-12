@@ -60,7 +60,7 @@ The three main services are:
 
 * Service Discovery - allows the app to detect the different iot devices inside a network
 * Service Controller - allows the app to interact with a device in the same network or through the Internet
-* Service Cloud - allows the app to get data from the cloud server
+* [Service Cloud](https://github.com/GhostBusters-APM/GhostHouse/wiki/Synchronization-service-(RemoteSyncService)) - allows the app to get data from the cloud server
 
 ### Data Storage 
 The application needs to store the devices of the different users in the cloud and for better experience purpouses in the phone as well. 
