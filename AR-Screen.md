@@ -1,3 +1,68 @@
+La tarea de Realidad Aumentada hace uso de la cámara del dispositivo móvil para reconocer una etiqueta QR establecida como _target_. Sobre su superficie superpone un modelo 3D de un botón que al presionarlo llama a un método en Android que envía una petición MQTT para activar el dispositivo deseado y previamente asociado a la aplicación. 
+
+Para la implementación se ha hecho uso de 4 plataformas.
+* Autodesk Maya 2018: Utilizada para la creación del modelo del botón y su animación.
+* Vuforia: Plataforma que proporciona las herramientas de AR necesarias.
+* Unity: Creación de la aplicación de AR con las herramientas proporcionadas por Vuforia. Además de las tareas específicas de AR, también se encarga de la detectar la pulsación sobre el botón, reproducir la animación del botón en los momentos adecuados, y generar la petición MQTT.
+* Android/Android Studio: Tras su creación en Unity, la aplicación se embebe a su vez en la aplicación de Android.
+# Maya
+A través de Autodesk Maya 2018 se crea el modelo 3D y se configuran las diferentes animaciones que se llevarán a cabo cuando el usuario pulse el botón. 
+[Imagen Modelo 3D]
+# Vuforia
+# Unity
+## Detección de la pulsación
+        if ((Input.touchCount > 0) && (Input.GetTouch(0).phase == TouchPhase.Began))
+        {
+            Ray raycast = Camera.main.ScreenPointToRay(Input.GetTouch(0).position);
+            RaycastHit raycastHit;
+            if (Physics.Raycast(raycast, out raycastHit))
+            {
+                Debug.Log("Something Hit");
+                if (raycastHit.collider.name == "Switch")
+                {
+                    [...]
+                }
+                               
+            }
+        }
+## Petición MQTT      
+                    AndroidJavaObject arPlugin = new AndroidJavaObject ("com.github.ghostbusters.ghosthouse.helper.unity.ArPlugin");
+                    AndroidJavaClass unityPlayer = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
+                    AndroidJavaObject activity = unityPlayer.GetStatic<AndroidJavaObject>("currentActivity");
+                    AndroidJavaObject context = activity.Call<AndroidJavaObject>("getApplicationContext");
+                    arPlugin.Call ("call", new AndroidPluginCallback (),context,off);
+Blabla
+
+    class AndroidPluginCallback : AndroidJavaProxy
+    {
+        public AndroidPluginCallback() : base("com.github.ghostbusters.ghosthouse.helper.unity.ArPluginCallback") { }
+
+        public void onSuccess(string message)
+        {
+            Debug.Log("ENTER callback onSuccess: " + message);
+        }
+        public void onError(string errorMessage)
+        {
+            Debug.Log("ENTER callback onError: " + errorMessage);
+        }
+    }
+
+## Animación
+                if (raycastHit.collider.name == "Switch")
+                {
+                    if (off) 
+                    {
+                        Debug.Log ("Switch On");
+                        anim.SetTrigger ("SwitchOn");
+                        off = false;
+                    } else 
+                    {
+                        Debug.Log ("Switch Off");
+                        anim.SetTrigger ("SwitchOff");
+                        off = true;
+                    }
+                }
+# Android
 # Tutorial para regenerar pantalla de unity en la aplicacion
 
 El tutorial que se ha seguido está en este [link](https://medium.com/@davidbeloosesky/embedded-unity-within-android-app-7061f4f473a)
