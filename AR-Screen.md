@@ -100,6 +100,7 @@ También es necesario un controlador de la animación en Android, que establece 
 ![Animacion Unity](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/Animacion_Unity.PNG)
 
 # Android
+Una vez creada la aplicación en Unity, esta se exporta en forma de proyecto Android, y desde el proyecto generado (que contiene tan solo la parte de Realidad Aumentada), se genera un archivo `aar` que se importa en el proyecto de la aplicación completa, permitiendo de esta manera embeber la aplicación Unity en la aplicación de Android del proyecto.
 # Tutorial para regenerar pantalla de unity en la aplicacion
 
 El tutorial que se ha seguido está en este [link](https://medium.com/@davidbeloosesky/embedded-unity-within-android-app-7061f4f473a)
