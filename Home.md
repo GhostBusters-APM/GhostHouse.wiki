@@ -74,7 +74,7 @@ The application doesn't need any other media resources rather than the back came
 * The AR library needs access to the camera but it does not save any capture
 
 ### Cloud
-![Cloud](https://github.com/GhostBusters-APM/GhostHouse/wiki/Cloud)
+[Cloud](https://github.com/GhostBusters-APM/GhostHouse/wiki/Cloud)
 ### IoT
 
 This project use a Sonoff POW to control the diferent devices an get a consumption measurement. 
