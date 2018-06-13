@@ -62,11 +62,11 @@ The three main services are:
 * Service Controller - allows the app to interact with a device in the same network or through the Internet
 * [Service Cloud](https://github.com/GhostBusters-APM/GhostHouse/wiki/Synchronization-service-(RemoteSyncService)) - allows the app to get data from the cloud server
 
-### Data Storage 
-The application needs to store the devices of the different users in the cloud and for better experience purpouses in the phone as well. 
+### Data Storage
+The fact that the IoT devices can generate data when the phone is not in reach raises the need to store said data in the cloud. In the backend information about the devices of the different user as well as the data these devices generate is stored. This has the side effect of allowing the user to use different phones to control her devices, providing a better experience for the user. This storage requirements are met with the following solution:
 
 * Data is stored in the cloud using a RDB and the main entities are the devices and their power draw across time.
-* In the phone there is a copy of the user's data and due to the requirements of the AR library its also necesary to use the external data storage
+* In the phone there is a copy of the user's data. As the data is already stored in a relational database it was decided to use the same structure to store this copy, using a [Room Database](https://github.com/GhostBusters-APM/GhostHouse/wiki/Database). This also allows us to meet the requirements of the AR library, that need the data in a permanent storage, which implies the option of caching the data in main memory once retrieved from the backend was a non go from the beginning.
 
 ### Media
 The application doesn't need any other media resources rather than the back camera
