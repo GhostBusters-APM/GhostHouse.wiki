@@ -11,6 +11,11 @@ A través de Autodesk Maya 2018 se crea el modelo 3D y se configuran las diferen
 ![Modelo 3D](https://raw.githubusercontent.com/wiki/GhostBusters-APM/GhostHouse/Modelo_3D.PNG)
 
 # Vuforia
+Se ha empleado vuforia para la generacion de los marcadores, en particular el marcador empleado es el siguiente
+
+![Marcador](https://github.com/GhostBusters-APM/GhostHouse/blob/master/Unity/DB/WikiQR.jpg)
+
+Se ha intentado emplear los frame markers de vuforia, sin embargo estos se encuentran descontinuados por parte del equipo y ya no son soportados, en su lugar existen una nueva variante pero estos son de pago y no se pueden emplear actualmente de forma gratuita.
 # Unity
 ## Detección de la pulsación
 Para detectar cuando el usuario pulsa en el botón para encender o apagar el dispositivo, se utiliza un rayo (Raycast) que comprueba si se ha colisionado con el modelo. El rayo guarda los objetos con los que ha colisionado, por lo que se comprueba si el objeto con el que ha colisionado es el Switch.
@@ -31,15 +36,31 @@ Para detectar cuando el usuario pulsa en el botón para encender o apagar el dis
         }
 ## Petición MQTT 
 Si el usuario ha pulsado el botón, en función de su estado (apagado o encendido), se llama a una función correspondiente en Android que a través del estado que recibe como parámetro realiza la llamada MQTT bien para encender el dispositivo, o bien para apagarlo.
-     
-                    AndroidJavaObject arPlugin = new AndroidJavaObject ("com.github.ghostbusters.ghosthouse.helper.unity.ArPlugin");
-                    AndroidJavaClass unityPlayer = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-                    AndroidJavaObject activity = unityPlayer.GetStatic<AndroidJavaObject>("currentActivity");
-                    AndroidJavaObject context = activity.Call<AndroidJavaObject>("getApplicationContext");
-                    arPlugin.Call ("call", new AndroidPluginCallback (),context,off);
- 
 
-    class AndroidPluginCallback : AndroidJavaProxy
+Esto es posible mediante la creación de un plugin android que se conecte con unity. Este plugin requiere de 3 parámetros, el contexto, el callback y el encendido o apagado.
+
+Para invocar al método se genera la llamada a java mediante el siguiente proxy
+<pre>
+ //Instanciacion de la clase ArPlugin que ha de estar definida en el proyecto Android
+ AndroidJavaObject arPlugin = new AndroidJavaObject ("com.github.ghostbusters.ghosthouse.helper.unity.ArPlugin");
+// Invocación del metodo no estático call, con los parametros, callback, context y la variable de encendido
+ arPlugin.Call ("call", new AndroidPluginCallback (),context,off);
+</pre>
+
+Obtención del contexto de ejecución en unity
+<pre>
+//Obtiene la clase de utilidad UnityPlayer
+AndroidJavaClass unityPlayer = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
+//Invoca al método estatico currentActivity y recupera la actividad
+AndroidJavaObject activity = unityPlayer.GetStatic<AndroidJavaObject>("currentActivity");
+//Para la actividad obtiene el contexto
+AndroidJavaObject context = activity.Call<AndroidJavaObject>("getApplicationContext");
+</pre>
+
+Creación del callback, en este caso es un androidProxy que implementa la interfaz ArPluginCallback
+
+<pre>
+  class AndroidPluginCallback : AndroidJavaProxy
     {
         public AndroidPluginCallback() : base("com.github.ghostbusters.ghosthouse.helper.unity.ArPluginCallback") { }
 
@@ -52,6 +73,9 @@ Si el usuario ha pulsado el botón, en función de su estado (apagado o encendid
             Debug.Log("ENTER callback onError: " + errorMessage);
         }
     }
+
+</pre>
+  
 
 ## Animación
 Además de comunicarse con la aplicación Android, cuando se pulsa el botón también se activa la animación del modelo, como se puede ver en el fragmento de código que se muestra a continuación. Para esto se tiene en cuenta el estado del dispositivo, es decir, si este se encuentra encendido o apagado, y además se enciende una luz verde o roja en función en uno u otro estado.
